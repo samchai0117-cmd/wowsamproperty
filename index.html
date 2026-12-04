@@ -134,12 +134,12 @@ html[lang="zh-CN"] .brand-text strong{font-family:"Noto Sans SC",var(--sans)}
   .mobile-menu ul{list-style:none;padding:8px 20px 18px}
   .mobile-menu a{display:block;padding:11px 0;text-decoration:none;color:#E6E8EA;border-bottom:1px solid rgba(255,255,255,.08)}
 }
-.brand-short{display:none}
+.brand-text .brand-short{display:none}
 @media (max-width:520px){
   .nav{gap:12px}
   .brand-text span{display:none}
   .brand-text strong{display:none}
-  .brand-text strong.brand-short{display:block;font-size:1.05rem}
+  .brand-text .brand-short{display:block;font-size:1.05rem}
 }
 
 /* ===== Hero slider ===== */
@@ -177,7 +177,7 @@ html[lang="zh-CN"] .brand-text strong{font-family:"Noto Sans SC",var(--sans)}
 
 /* ===== Search panel ===== */
 .search-wrap{position:relative;z-index:5;margin-top:-78px}
-.search{background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:22px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:16px;align-items:end;border:1px solid var(--line)}
+.search{background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:22px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:16px;align-items:end;border:1px solid var(--line)}
 .search label{display:block;font-size:.8rem;font-weight:600;color:var(--muted);margin-bottom:6px}
 .search select{width:100%;height:48px;border:1px solid var(--line);border-radius:var(--radius);padding:0 12px;background:#fff;cursor:pointer}
 .search .btn{height:48px;padding:0 26px}
@@ -246,6 +246,47 @@ html[lang="zh-CN"] .brand-text strong{font-family:"Noto Sans SC",var(--sans)}
 .area span{font-size:.86rem;color:var(--muted)}
 .area em{font-style:normal;font-size:.8rem;font-weight:600;margin-top:6px}
 
+/* ===== JS-SEZ zones ===== */
+.sez{background:var(--ink-2);color:#fff}
+.sez .eyebrow{color:var(--accent-light)}
+.sez .section-head p{color:#C9CDD1}
+.sez-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:start}
+.sez-box{border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:18px}
+.sez-chips{display:flex;flex-wrap:wrap;gap:10px}
+.sez-chips button{display:inline-flex;align-items:center;gap:10px;background:#3A3B3E;border:1px solid #47484C;color:#F1F2F3;border-radius:6px;padding:12px 18px;font-size:1.05rem;font-weight:500;cursor:pointer;text-align:left;transition:background .15s}
+.sez-chips button:hover{background:#45464A}
+.sez-chips button[aria-pressed="true"]{background:#1C2329;border-color:#3D4A57;color:#fff}
+.sez-chips button.zero{color:#8A8D92}
+.sez-chips button.zero[aria-pressed="true"]{color:#C9CDD1}
+.sez-chips b{font-weight:400;color:#AEB2B7;margin-left:4px}
+.sez-chips button[aria-pressed="true"] b{color:#fff}
+.sez-chips button.zero b{color:inherit}
+.sez-detail{margin-top:18px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.sez-detail h3{font-size:1.3rem;margin-bottom:6px}
+.sez-detail p{color:#C9CDD1;font-size:.92rem;margin-bottom:12px}
+.sez-detail ul{list-style:none;display:grid;gap:8px;margin-bottom:16px}
+.sez-detail li button{width:100%;display:flex;justify-content:space-between;gap:12px;text-align:left;background:rgba(255,255,255,.06);border:0;border-radius:6px;padding:10px 12px;color:#fff;cursor:pointer;font-size:.9rem}
+.sez-detail li button:hover{background:rgba(255,255,255,.12)}
+.sez-detail li span{color:#C9CDD1;white-space:nowrap}
+.sez-map{background:none}
+.sez-map>svg{border-radius:10px}
+.sez-map>svg{display:block;width:100%;height:auto}
+.sez-map .zone,.sez-map .mk{cursor:pointer}
+.sez-map .zone{opacity:.92;transition:opacity .15s}
+.sez-map .zone:hover,.sez-map .zone.on{opacity:1}
+.sez-map .zone.on{stroke:#fff;stroke-width:4}
+.sez-map .mk:hover circle{stroke:#fff;stroke-width:3}
+.sez-map .mk:focus{outline:none}.sez-map .mk:focus-visible circle:first-child{stroke:#FFD54A;stroke-width:5}
+.sez-map text{font-family:var(--sans);pointer-events:none}
+.sez-legend{list-style:none;display:grid;grid-template-columns:repeat(2,max-content);gap:14px 36px;padding:20px 4px 4px;margin:0;font-size:1.15rem;color:#D5D8DC}
+.sez-legend li{display:flex;align-items:center;gap:12px}
+.sez-legend svg{width:36px;height:36px;flex:none}
+@media (max-width:520px){.sez-legend{font-size:1rem;gap:12px 22px}.sez-legend svg{width:30px;height:30px}}
+.sez-chips i{font-style:normal;font-weight:700;min-width:.8em;flex:none}
+@media (max-width:520px){.sez-chips button{font-size:.95rem;padding:10px 14px}}
+.sez-note{font-size:.95rem;line-height:1.5;color:#C9CDD1;margin-top:14px}
+@media (max-width:900px){.sez-grid{grid-template-columns:1fr}}
+
 /* ===== About ===== */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .about-photo{position:relative;border-radius:12px;background:linear-gradient(160deg,#2A2F35,#16191C);aspect-ratio:4/4.3;overflow:hidden}
@@ -304,7 +345,7 @@ html[lang="zh-CN"] .sentence{font-family:"Noto Sans SC",var(--sans)}
 
 /* ===== Footer ===== */
 footer{background:var(--ink-3);color:#C9CDD1;padding:56px 0 28px;font-size:.92rem}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr 1fr 1fr;gap:32px;margin-bottom:36px}
 footer h4{color:#fff;font-size:.95rem;margin-bottom:12px}
 footer ul{list-style:none;display:grid;gap:7px}
 footer a{text-decoration:none;color:#C9CDD1}
@@ -397,6 +438,10 @@ dialog.video::backdrop{background:rgba(0,0,0,.85)}
       <select id="fArea"></select>
     </div>
     <div>
+      <label for="fSez" data-i18n="sezLabel">JS-SEZ zone</label>
+      <select id="fSez"></select>
+    </div>
+    <div>
       <label for="fType" data-i18n="type">Property type</label>
       <select id="fType"></select>
     </div>
@@ -453,6 +498,27 @@ dialog.video::backdrop{background:rgba(0,0,0,.85)}
 
     <!-- EDIT: disclaimer -->
     <p class="disclaimer" data-i18n="disclaimer">Prices and details are correct to the best of our knowledge when published and may change without notice. Some homes shown in older video tours may already be sold. Please WhatsApp to confirm availability. Nothing on this website forms part of an offer or contract.</p>
+  </div>
+</section>
+
+<!-- ============ JS-SEZ FLAGSHIP ZONES (see SEZ in the script) ============ -->
+<section class="section sez" id="sez">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">JS-SEZ</span>
+      <h2 data-i18n="sezTitle">Browse by JS-SEZ flagship zone</h2>
+      <p data-i18n="sezSub">The Johor–Singapore Special Economic Zone has nine flagship zones. Pick one to see the homes in and around it.</p>
+    </div>
+    <div class="sez-grid">
+      <div class="sez-box">
+        <div class="sez-chips" id="sezChips" role="group" aria-label="JS-SEZ zones"></div>
+        <div class="sez-detail" id="sezDetail" aria-live="polite"></div>
+      </div>
+      <div>
+        <div class="sez-map" id="sezMap"></div>
+        <p class="sez-note" data-i18n="sezNote">Zones A–I follow the layout of the official JS-SEZ flagship-zone map; shapes are simplified and approximate, not official boundaries. Homes are matched to a zone by town.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -554,7 +620,11 @@ dialog.video::backdrop{background:rgba(0,0,0,.85)}
         </ul>
       </div>
       <div>
-        <h4 data-i18n="navAreas">Areas</h4>
+        <h4 data-i18n="sezFooter">JS-SEZ zones</h4>
+        <ul id="footerSez"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="byArea">Browse by area</h4>
         <ul id="footerAreas"></ul>
       </div>
       <div>
@@ -612,6 +682,23 @@ const TYPES = {
   bungalow: { en:'Bungalow',       zh:'独立式洋房' },
   condo:    { en:'Condo',          zh:'公寓' }
 };
+
+/* JS-SEZ flagship zones A–I (lettering follows the official flagship-zone map).
+   areas = which of the ZONES above count as this flagship zone (approximate, by town).
+   poly = simplified zone outline, x/y = letter marker, on the 1048×760 schematic map. */
+const SEZ = [
+  { k:'jbw',  L:'A', en:'Johor Bahru Waterfront',            zh:'新山海滨',            areas:['jb'],       x:420, y:405, c:'#62B4CE', poly:'403,233 463,223 483,273 563,303 623,343 623,373 583,413 543,445 463,438 403,448 353,473 353,403 403,363 383,303 343,303 403,263' },
+  { k:'ip',   L:'B', en:'Iskandar Puteri',                   zh:'依斯干达公主城',       areas:['iskandar'], x:290, y:433, c:'#5BA6E3', poly:'228,368 293,338 353,373 353,473 323,503 303,543 243,513 223,433' },
+  { k:'tp',   L:'C', en:'Tanjung Pelepas',                   zh:'丹绒帕拉帕斯',         areas:[],           x:240, y:551, c:'#9C9FD6', poly:'133,383 228,368 223,433 243,513 303,543 283,573 213,603 163,583 143,513 133,453' },
+  { k:'tlkk', L:'D', en:'Tanjung Langsat – Kong Kong',       zh:'丹绒朗萨 – 宫宫',      areas:[],           x:656, y:440, c:'#5E9EE3', poly:'573,233 613,223 643,273 683,283 713,353 713,423 683,453 643,488 583,463 623,373 623,343 563,303' },
+  { k:'ss',   L:'E', en:'Senai – Skudai',                    zh:'士乃 – 士姑来',        areas:['skudai'],   x:303, y:248, c:'#92C5DC', poly:'328,93 383,163 413,233 403,263 343,303 283,343 243,363 213,403 183,393 173,313 193,283 233,183 333,98' },
+  { k:'ks',   L:'F', en:'Kulai – Sedenak',                   zh:'古来 – 士年纳',        areas:['kulai'],    x:153, y:170, c:'#6EA4BF', poly:'33,168 123,83 323,83 333,98 233,183 193,283 173,313 83,243' },
+  { k:'dp',   L:'G', en:'Desaru – Penawar',                  zh:'迪沙鲁 – 巴南瓦',      areas:[],           x:950, y:351, c:'#8B8EE0', poly:'683,283 723,103 863,83 893,123 943,203 983,263 1018,373 1003,453 963,503 843,503 783,463 743,423 713,423 713,353' },
+  { k:'pg',   L:'H', en:'Pengerang',                         zh:'边佳兰',              areas:[],           x:904, y:533, c:'#A7A4E9', poly:'813,508 873,503 963,508 973,558 903,578 843,568 803,543' },
+  { k:'fc',   L:'I', en:'Forest City Special Financial Zone', zh:'森林城市特别金融区',    areas:[],           x:231, y:688, c:'#2E3A8C', poly:'78,588 203,608 263,673 253,753 78,673', dashed:true },
+  { k:'out',  en:'Outside the flagship zones',        zh:'旗舰区以外',           areas:['east'] }
+];
+const sezOf = zone => (SEZ.find(s => s.areas.includes(zone)) || {}).k;
 
 const FEATURED = [
   { id:'f1', status:'resale', zone:'iskandar', type:'semid', img:'images/bukit-indah-semi-d.jpg', link:PG+'bukit-indah-for-sale-by-sam-chai-502471254',
@@ -694,6 +781,13 @@ const T = {
     brand:'Johor Bahru Property Hub', brandSub:'Homes in JB · Sam Chai, REN 48609',
     navHomes:'Homes', navProjects:'New projects', navAreas:'Areas', navAbout:'About', navCta:'Free consultation',
     lookingFor:'Looking for', area:'Area', type:'Property type',
+    sezLabel:'JS-SEZ zone', allSez:'All JS-SEZ zones', sezFooter:'JS-SEZ zones', byArea:'Browse by area', allAreasLink:'All areas',
+    sezTitle:'Browse by JS-SEZ flagship zone',
+    sezSub:'The Johor–Singapore Special Economic Zone has nine flagship zones. Pick one to see the homes in and around it.',
+    sezNote:'Zones A–I follow the layout of the official JS-SEZ flagship-zone map; shapes are simplified and approximate, not official boundaries. Homes are matched to a zone by town.',
+    sezNone:"No homes listed in this zone yet. WhatsApp me and I'll let you know when something comes up.",
+    sezOut:'Austin, Tebrau and Permas: mature eastern suburbs outside the nine flagship zones.',
+    sezSeeAll:n=>`See all ${n} home${n===1?'':'s'}`, sezAsk:'Ask about this zone', singapore:'SINGAPORE', airport:'Senai International Airport', pgHwy:'Pasir Gudang Highway', ptp:'Port of Tanjung Pelepas', jport:'Johor Port', tlport:'Tanjung Langsat Port', pdt:'Pengerang Deepwater Terminal', woodlands:'Woodlands Checkpoint', tuas:'Tuas Checkpoint', hwNse:'E1/E2 North–South Expressway', hwE22:'E22 Senai–Desaru Expressway', hwE3:'E3 Second Link Expressway', lgPort:'Seaport', lgAirport:'Airport', lgCheck:'Singapore checkpoint', lgHwy:'Highway',
     stAll:'All homes', stResale:'Resale homes', stNew:'New projects',
     allAreas:'All areas', allTypes:'All types',
     showN:n=>`Show ${n} home${n===1?'':'s'}`,
@@ -744,6 +838,13 @@ const T = {
     brand:'Johor Bahru Property Hub', brandSub:'新山房地产 · Sam Chai, REN 48609',
     navHomes:'房源', navProjects:'新项目', navAreas:'地区', navAbout:'关于我', navCta:'免费咨询',
     lookingFor:'我想找', area:'地区', type:'房屋类型',
+    sezLabel:'JS-SEZ 经济特区', allSez:'全部特区旗舰区', sezFooter:'JS-SEZ 旗舰区', byArea:'按地区浏览', allAreasLink:'全部地区',
+    sezTitle:'按 JS-SEZ 旗舰区浏览',
+    sezSub:'柔佛–新加坡经济特区（JS-SEZ）共有九个旗舰区。选择一个，查看区内及周边的房源。',
+    sezNote:'A–I 区按官方 JS-SEZ 旗舰区地图排列；形状为简化示意，并非官方边界。房源按所在城镇归入旗舰区。',
+    sezNone:'这个旗舰区目前还没有房源。WhatsApp 我，有合适的房源会通知你。',
+    sezOut:'Austin、地不佬、Permas：东部成熟住宅区，不在九个旗舰区内。',
+    sezSeeAll:n=>`查看全部 ${n} 间房源`, sezAsk:'询问这个区', singapore:'新加坡', airport:'士乃国际机场', pgHwy:'巴西古当大道', woodlands:'兀兰关卡', tuas:'大士关卡', hwNse:'E1/E2 南北大道', hwE22:'E22 士乃–迪沙鲁大道', hwE3:'E3 第二通道大道', ptp:'丹绒帕拉帕斯港', jport:'柔佛港', tlport:'丹绒朗萨港', pdt:'边佳兰深水码头', lgPort:'海港', lgAirport:'机场', lgCheck:'新加坡关卡', lgHwy:'高速公路',
     stAll:'全部房源', stResale:'二手房', stNew:'新项目',
     allAreas:'全部地区', allTypes:'全部类型',
     showN:n=>`显示 ${n} 间房源`,
@@ -814,13 +915,16 @@ const HOMES = [
 const name = h => lang === 'zh' ? h.zh : h.en;
 const priceText = h => typeof h.price === 'string' ? h.price : (h.price ? h.price[lang] : '');
 
-const filters = { status:'all', zone:'all', type:'all' };
+const filters = { status:'all', zone:'all', sez:'all', type:'all' };
 let sortMode = 'rec', shown = 8;
 const PAGE = 8;
+const ALL = { status:'all', zone:'all', sez:'all', type:'all' };
 
 function matches(h, f = filters){
-  return (f.status === 'all' || h.status === f.status) && (f.zone === 'all' || h.zone === f.zone) && (f.type === 'all' || h.type === f.type);
+  return (f.status === 'all' || h.status === f.status) && (f.zone === 'all' || h.zone === f.zone)
+    && (f.sez === 'all' || sezOf(h.zone) === f.sez) && (f.type === 'all' || h.type === f.type);
 }
+const sezName = k => { const s = SEZ.find(x => x.k === k); return (s.L ? s.L + ' · ' : '') + s[lang]; };
 function sorted(list){
   const l = [...list];
   if (sortMode === 'new') l.sort((a,b) => (a.kind === 'video' ? a.order : 1000+a.order) - (b.kind === 'video' ? b.order : 1000+b.order));
@@ -895,10 +999,11 @@ function fillSelects(){
   const opt = (v, l, cur) => `<option value="${v}"${v === cur ? ' selected' : ''}>${esc(l)}</option>`;
   $('#fStatus').innerHTML = opt('all', t('stAll'), filters.status) + opt('resale', t('stResale'), filters.status) + opt('new', t('stNew'), filters.status);
   $('#fArea').innerHTML = opt('all', t('allAreas'), filters.zone) + Object.keys(ZONES).map(k => opt(k, ZONES[k][lang], filters.zone)).join('');
+  $('#fSez').innerHTML = opt('all', t('allSez'), filters.sez) + SEZ.map(s => opt(s.k, sezName(s.k), filters.sez)).join('');
   $('#fType').innerHTML = opt('all', t('allTypes'), filters.type) + Object.keys(TYPES).map(k => opt(k, TYPES[k][lang], filters.type)).join('');
   $('#sortSel').innerHTML = opt('rec', t('sortRec'), sortMode) + opt('new', t('sortNew'), sortMode);
 }
-function draftFilters(){ return { status:$('#fStatus').value, zone:$('#fArea').value, type:$('#fType').value }; }
+function draftFilters(){ return { status:$('#fStatus').value, zone:$('#fArea').value, sez:$('#fSez').value, type:$('#fType').value }; }
 function updateShowBtn(){ const n = HOMES.filter(h => matches(h, draftFilters())).length; $('#showBtn').textContent = t('showN', n); }
 
 function renderGrid(){
@@ -908,6 +1013,7 @@ function renderGrid(){
     `<button type="button" data-status="${s}" aria-pressed="${filters.status === s}">${t(s === 'all' ? 'stAll' : s === 'resale' ? 'stResale' : 'stNew')}</button>`).join('');
   const act = [];
   if (filters.zone !== 'all') act.push(`<button type="button" data-clear="zone">${esc(ZONES[filters.zone][lang])} ✕</button>`);
+  if (filters.sez !== 'all') act.push(`<button type="button" data-clear="sez">JS-SEZ: ${esc(sezName(filters.sez))} ✕</button>`);
   if (filters.type !== 'all') act.push(`<button type="button" data-clear="type">${esc(TYPES[filters.type][lang])} ✕</button>`);
   if (act.length) act.push(`<button type="button" data-clear="all">${t('clear')}</button>`);
   $('#activeFilters').innerHTML = act.join('');
@@ -924,8 +1030,75 @@ function renderAreas(){
     const n = HOMES.filter(h => h.zone === k).length;
     return `<button class="area" type="button" data-zone="${k}"><span class="num">${n}</span><strong>${esc(ZONES[k][lang])}</strong><span>${esc(lang === 'zh' ? ZONES[k].dzh : ZONES[k].den)}</span><em>${t('seeHomes', n)}</em></button>`;
   }).join('');
-  $('#footerAreas').innerHTML = Object.keys(ZONES).map(k => `<li><a href="#homes" data-zone="${k}">${esc(ZONES[k][lang])}</a></li>`).join('');
+  $('#footerAreas').innerHTML = Object.keys(ZONES).map(k => `<li><a href="#homes" data-zone="${k}">${esc(ZONES[k][lang])}</a></li>`).join('')
+    + `<li><a href="#homes" data-clear-all>${t('allAreasLink')}</a></li>`;
+  $('#footerSez').innerHTML = SEZ.filter(s => s.k === 'out' || s.areas.length).map(s => `<li><a href="#homes" data-sez="${s.k}">${esc(sezName(s.k))}</a></li>`).join('');
 }
+
+/* ---------- JS-SEZ section ---------- */
+let sezPick = 'ss';
+const sezCount = k => HOMES.filter(h => sezOf(h.zone) === k).length;
+function renderSez(){
+  $('#sezChips').innerHTML = SEZ.map(s => { const n = sezCount(s.k);
+    return `<button type="button" data-sezpick="${s.k}" aria-pressed="${s.k === sezPick}" class="${n ? '' : 'zero'}">${s.L ? `<i>${s.L}</i>` : ''}${esc(s[lang])}</button>`; }).join('');
+  const s = SEZ.find(x => x.k === sezPick), list = sorted(HOMES.filter(h => sezOf(h.zone) === s.k)), n = list.length;
+  const desc = s.k === 'out' ? t('sezOut') : n ? s.areas.map(a => lang === 'zh' ? ZONES[a].dzh : ZONES[a].den).join(' ') : t('sezNone');
+  $('#sezDetail').innerHTML = `<h3>${esc(sezName(s.k))}</h3><p>${esc(desc)}</p>
+    ${n ? `<ul>${list.slice(0, 3).map(h => `<li><button type="button" data-open="${h.id}"><strong>${esc(name(h))}</strong><span>${esc(priceText(h) || t('askPrice'))}</span></button></li>`).join('')}</ul>
+      <button class="btn btn-light btn-sm" type="button" data-sez="${s.k}">${t('sezSeeAll', n)}</button>`
+    : `<a class="btn btn-light btn-sm" href="${waLink(`Hi Sam, I'm interested in homes around ${s.en} (JS-SEZ).`)}" target="_blank" rel="noopener">${t('sezAsk')}</a>`}`;
+  renderSezMap();
+}
+function renderSezMap(){
+  const SEA = '#1F2266', LAND = '#A4A6A9', HW = '#C9A75E', RED = '#E35D69', EDGE = '#D3D7DF';
+  const LANDPTS = '0,0 833,0 883,73 933,123 943,203 993,283 1018,363 1013,423 983,503 963,558 903,578 843,568 803,543 763,503 723,478 683,483 643,488 613,483 583,463 543,445 503,443 463,438 403,448 353,473 323,503 303,543 283,573 253,603 213,633 188,683 168,673 143,613 113,523 73,433 33,383 0,363';
+  const textW = s => [...s].reduce((w, ch) => w + (ch.charCodeAt(0) > 255 ? 16 : 8.4), 0);
+  const box = (x, y, s) => { const w = textW(s) + 16;
+    return `<g><rect x="${x - w / 2}" y="${y - 13}" width="${w}" height="24" rx="4" fill="#3B3524" fill-opacity=".72" stroke="${HW}" stroke-opacity=".8"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="15" font-weight="600" fill="#F2D9A2">${esc(s)}</text></g>`; };
+  const lbl = (x, y, s, a = 'middle') =>
+    `<text x="${x}" y="${y}" text-anchor="${a}" font-size="17" font-weight="800" fill="#fff" stroke="${SEA}" stroke-width="5" paint-order="stroke" letter-spacing="-.3">${esc(s)}</text>`;
+  const ico = (x, y, inner, r = 12) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="#9EA2A7" stroke="#C9CDD2" stroke-width="2"/>${inner}</g>`;
+  const ANCHOR = `<g fill="none" stroke="#5F6469" stroke-width="1.6" stroke-linecap="round"><circle cy="-5.5" r="1.8"/><path d="M0 -3.5 V6.5 M-3.5 -1 H3.5 M-6 2 Q-5 6.5 0 6.5 Q5 6.5 6 2"/></g>`;
+  const PLANE = `<path d="M0 -8 L2 -2.5 L8 0.5 L8 2.5 L2 1.2 L1.4 5.5 L3.4 7 L3.4 8 L0 7.4 L-3.4 8 L-3.4 7 L-1.4 5.5 L-2 1.2 L-8 2.5 L-8 0.5 L-2 -2.5 Z" fill="#5F6469"/>`;
+  const port = (x, y) => ico(x, y, ANCHOR), air = (x, y) => ico(x, y, PLANE), chk = (x, y) => ico(x, y, '', 9);
+  const road = pts => `<polyline points="${pts}" fill="none" stroke="${HW}" stroke-opacity=".75" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const zone = s => `<polygon class="zone${s.k === sezPick ? ' on' : ''}" data-sezpick="${s.k}" points="${s.poly}" fill="${s.c}" stroke="${EDGE}" stroke-width="2"${s.dashed ? ' fill-opacity=".85" stroke-dasharray="7 5"' : ''}><title>${s.L} · ${esc(s[lang])}</title></polygon>`;
+  const markers = SEZ.filter(s => s.L).map(s => { const on = s.k === sezPick;
+    return `<g class="mk${on ? ' on' : ''}" data-sezpick="${s.k}" role="button" tabindex="0" aria-label="${s.L} · ${esc(s[lang])}, ${t('nHomes', sezCount(s.k))}">
+      <circle cx="${s.x}" cy="${s.y}" r="${on ? 42 : 38}" fill="${RED}"${on ? ' stroke="#fff" stroke-width="5"' : ''}/>
+      <text x="${s.x}" y="${s.y + 14}" text-anchor="middle" font-size="40" font-weight="500" fill="#fff">${s.L}</text></g>`; }).join('');
+  $('#sezMap').innerHTML = `<svg viewBox="0 0 1048 760" role="group" aria-label="${esc(t('sezTitle'))}">
+    <defs><clipPath id="sezLand"><polygon points="${LANDPTS}"/></clipPath></defs>
+    <rect width="1048" height="760" fill="${SEA}"/>
+    <polygon points="${LANDPTS}" fill="${LAND}"/>
+    <g clip-path="url(#sezLand)">${SEZ.filter(s => s.poly && !s.dashed).map(zone).join('')}</g>
+    <polygon points="328,595 353,543 403,488 463,468 523,465 560,482 600,500 615,520 603,553 563,593 523,633 483,673 453,683 428,643 383,628 343,623" fill="${LAND}"/>
+    <polygon points="358,668 385,660 400,672 380,690 358,684" fill="${LAND}"/>
+    <text x="478" y="572" text-anchor="middle" font-size="15" letter-spacing="1" fill="#8A8E93">${t('singapore')}</text>
+    ${SEZ.filter(s => s.dashed).map(zone).join('')}
+    ${road('128,0 213,183 293,273 353,333 423,403 463,433 503,453')}
+    ${road('328,283 423,268 563,303 703,338 903,288 978,318')}
+    ${road('283,313 278,403 293,503 323,593')}
+    ${road('423,403 523,438 573,453 613,483')}
+    ${box(188, 90, t('hwNse'))}${box(818, 276, t('hwE22'))}${box(570, 393, t('pgHwy'))}${box(193, 484, t('hwE3'))}
+    ${markers}
+    ${air(330, 283)}${lbl(330, 318, t('airport'))}
+    ${chk(503, 453)}${lbl(488, 459, t('woodlands'), 'end')}
+    ${port(613, 483)}${lbl(613, 516, t('jport'))}
+    ${port(716, 459)}${lbl(736, 465, t('tlport'), 'start')}
+    ${port(823, 543)}${lbl(843, 594, t('pdt'))}
+    ${port(278, 576)}${lbl(262, 582, t('ptp'), 'end')}
+    ${chk(328, 593)}${lbl(328, 628, t('tuas'))}
+    </svg>
+    <ul class="sez-legend">
+      <li><svg viewBox="-14 -14 28 28">${port(0, 0)}</svg>${t('lgPort')}</li>
+      <li><svg viewBox="-14 -14 28 28">${air(0, 0)}</svg>${t('lgAirport')}</li>
+      <li><svg viewBox="-14 -14 28 28">${chk(0, 0)}</svg>${t('lgCheck')}</li>
+      <li><svg viewBox="0 -5 30 10"><line x1="0" y1="0" x2="30" y2="0" stroke="${HW}" stroke-width="6"/></svg>${t('lgHwy')}</li>
+    </ul>`;
+}
+function pickSez(k){ sezPick = k; renderSez(); }
+$('#sezMap').addEventListener('keydown', e => { const p = e.target.closest('[data-sezpick]'); if (p && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pickSez(p.dataset.sezpick); } });
 function applyFilters(f, scroll = true){
   Object.assign(filters, f); shown = PAGE;
   fillSelects(); updateShowBtn(); renderGrid();
@@ -938,8 +1111,13 @@ $('#moreBtn').addEventListener('click', () => { shown += PAGE; renderGrid(); });
 document.addEventListener('click', e => {
   const s = e.target.closest('[data-status]'); if (s) return applyFilters({ status:s.dataset.status }, false);
   const c = e.target.closest('[data-clear]');
-  if (c) return applyFilters(c.dataset.clear === 'all' ? { status:'all', zone:'all', type:'all' } : { [c.dataset.clear]:'all' }, false);
-  const z = e.target.closest('[data-zone]'); if (z) { e.preventDefault(); return applyFilters({ zone:z.dataset.zone, status:'all', type:'all' }); }
+  if (c) return applyFilters(c.dataset.clear === 'all' ? ALL : { [c.dataset.clear]:'all' }, false);
+  if (e.target.closest('[data-clear-all]')) { e.preventDefault(); return applyFilters(ALL); }
+  const z = e.target.closest('[data-zone]'); if (z) { e.preventDefault(); return applyFilters({ ...ALL, zone:z.dataset.zone }); }
+  const sz = e.target.closest('[data-sez]'); if (sz) { e.preventDefault(); return applyFilters({ ...ALL, sez:sz.dataset.sez }); }
+  const sp = e.target.closest('[data-sezpick]'); if (sp) return pickSez(sp.dataset.sezpick);
+  const op = e.target.closest('[data-open]');
+  if (op) { const h = HOMES.find(x => x.id === op.dataset.open); return h.kind === 'video' ? openVideo(h.yt) : window.open(h.link, '_blank', 'noopener'); }
   const v = e.target.closest('[data-video]'); if (v) return openVideo(v.dataset.video);
 });
 
@@ -1018,7 +1196,7 @@ function setLang(l){
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   document.querySelectorAll('[data-i18n]').forEach(el => { const v = T[l][el.dataset.i18n]; if (typeof v === 'string') el.textContent = v; });
   try { localStorage.setItem('lang', l); } catch (e) {}
-  fillSelects(); updateShowBtn(); renderSlide(); renderProjects(); renderGrid(); renderAreas(); renderWizard();
+  fillSelects(); updateShowBtn(); renderSlide(); renderProjects(); renderGrid(); renderAreas(); renderSez(); renderWizard();
 }
 document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
